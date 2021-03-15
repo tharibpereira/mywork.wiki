@@ -1,12 +1,8 @@
 # Hi! Welcome to CroctLand 
 
-The platform is also expertly designed for developers, allowing them to focus on building great products instead of expensive personalization infrastructure.
+The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value .
 
-type of personalization
-three main avenues: boost conversion, improve user experience, and increase engagement.
-
-customers use the platform for
-Marketing, product, and engineering teams use Croct to drive revenue with more targeted messages and to increase the near-term customer lifetime value.
+It will take a few minuts to learn how to work with our xxx
 
 * Integrating with Croct 
 * SDK for JavaScript
