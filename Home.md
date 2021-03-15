@@ -2,10 +2,9 @@
 
 The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product, and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value.
 
-Let's go through an overview of what is necessary to integrate your app into Croct's
+Let's go through an overview of what is necessary to integrate your app into Croct's in the blink of an eye.
 
-- Integrating with Croct 
-Here you will have an idea of how to start the integration process
+- [Integrating with Croct]
 * SDK for JavaScript
 * Implementation process
 * Developer tools
@@ -90,6 +89,8 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 ## Croct SDK for Java
 
 ## Implementation process
+
+The implementation process consists of gathering data, defining a personalization strategy and goal, and implementing. The first step is gathering the information that will fuel the personalization engine – it’s common to all other steps. The second step is defining the audience, whether it will be an experiment or not (like an A/B test), what will be personalized, and which metrics will help to measure the outcome of the personalization. The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
 
 ## Installation
 
