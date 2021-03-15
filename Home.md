@@ -1,3 +1,7 @@
+<p align="center">
+   <img width="100%" alt="Croct" title="Croct" src="">
+</p>
+
 # Hi! Welcome to CroctLand
 
 The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product, and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value.
