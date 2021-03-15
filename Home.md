@@ -1,4 +1,4 @@
-# Hi! Welcome to CroctLand 
+<FONT COLOR="#4dd684">Hi! Welcome to CroctLand</FONT>
 
 The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product, and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value.
 
@@ -87,6 +87,7 @@ Try clicking _"👋 Say Hey"_, and you should see a personalized greeting.
 in-depth walk-through, check out our [quick start guide](docs/quick-start.md). 
 
 ## Croct SDK for Java
+
 
 ## Implementation process
 
