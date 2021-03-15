@@ -5,7 +5,7 @@ The Croct platform is designed with great care and attention so that you, develo
 Let's go through an overview of what is necessary to integrate your app into Croct's in the blink of an eye.
 
 - [Integrating with Croct ](https://github.com/tharibpereira/mywork/wiki#integrating-with-croct)
-* SDK for JavaScript
+- [SDK for JavaScript](https://github.com/tharibpereira/mywork/wiki#croct-sdk-for-java)
 * Implementation process
 * Developer tools
 * CQL - Contextual Query Language
