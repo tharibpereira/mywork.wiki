@@ -1,27 +1,182 @@
 # Hi! Welcome to CroctLand 
 
-The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value .
+The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product, and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value.
 
 Let's go through an overview of what is necessary to integrate your app into Croct's
 
-* Integrating with Croct 
+- Integrating with Croct 
+Here you will have an idea of how to start the integration process
 * SDK for JavaScript
 * Implementation process
 * Developer tools
 * CQL - Contextual Query Language
 
-### Integrating with Croct 
+## Integrating with Croct 
 
-### SDK for JavaScript
+The steps to integrate your application with Croct are common across all SDKs. We provide a variety of client, server, and mobile SDKs for you to use. To learn more about our SDK offerings, read Choosing an SDK.
 
-### Implementation process
-https://github.com/croct-tech/plug-js/blob/master/docs/quick-start.md
+Plug JS is the easiest way to collect, manage, and consume real-time data to fuel personalized experiences. 
+A single line of code gives you a fully-featured devkit for building natively personalized applications.
 
-## Developer tools
+- **Zero configuration.** No setup steps required.
+- **No backend necessary.** Deliver personalized experiences from static sites.
+- **Fast queries.** Double-digit millisecond latency for real-time evaluations.
+- **Fully extensible API.** Easily add and share new features via plugins.
+- **Type-Safe.** Typescript typings included.
+- **Playground integration** One-click to connect, no configuration needed.
+
+### Getting Started
+
+> 🏖️ **Just for your convenience**  
+> We will use CodePen throughout the tutorial to let you play with the examples right in your browser.
+
+Follow the steps below to connect the playground with CodePen:
+
+1. [Open the playground](http://play.croct.com/)
+2. Click on the _"Don't have an API Key?"_ link to proceed in sandbox mode
+3. Enter the URL `https://codepen.io/pen`
+4. Click on _"Let's play!"_
+
+<br />
+
+<p align="center">
+    <img src="https://user-images.githubusercontent.com/943036/99390593-a8242780-28b7-11eb-8966-761aea2b3b3d.gif" alt="Connecting" title="Connecting" width="600" />
+</p>
+
+> 💡️ **Hint**  
+> You will typically use an API key to connect to your development, staging, or production environments in real cases,
+> but you can also use a local URL, such as `https://localhost/myapp`.
+
+Now, try evaluating the expression below:
+
+```
+user is returning
+```
+
+After clicking on the _Evaluate_ button, you will see the result at the bottom of the page, which is either `true` or 
+`false` depending on whether it is the first time playing with this example.
+
+Let's now implement our first personalization feature. Click on the three-dots icon on the editor's top right corner 
+and select _"Open in CodePen"_. Then, copy the code below and paste into the HTML panel:
+
+```html
+<button onclick="hey()">👋 Say hey</button>
+
+<script>  
+  function welcome() {
+    if (confirm('Welcome! Do you want to take a look at our quick start guide?')) {
+      window.open('https://croct.link/plug-js/quick-start');
+    }
+  }
+  
+  function welcomeBack() {
+    if (confirm('Welcome back! How about joining us on Slack this time?')) {
+      window.open('https://croct.link/community');
+    }
+  }
+  
+  function hey() {
+    croct.evaluate('user is returning')
+       .then(returning => returning ? welcomeBack() : welcome()); 
+  }
+</script>
+```
+
+Try clicking _"👋 Say Hey"_, and you should see a personalized greeting.
+
+🎉 **Congratulations!** You have successfully implemented your first personalization feature using Croct. For a more 
+in-depth walk-through, check out our [quick start guide](docs/quick-start.md). 
+
+## Croct SDK for Java
+
+## Implementation process
+
+## Installation
+
+There are two ways to install the Croct SDK: 
+
+### NPM
+
+The recommended way to install the SDK is via [NPM](https://npmjs.com). It pairs nicely with module bundlers such as 
+Webpack or Browserify and includes Typescript typings.
+
+In most cases, it should be as simple as running the following in your project:
+
+```sh
+npm install @croct/plug
+```
+
+Then, call [`croct.plug`](docs/plug.md#plug) passing the App ID to initialize the SDK:
+
+```js
+import croct from '@croct/plug';
+
+croct.plug({appId: '<APP_ID>'});
+```
+
+#### Script Tag
+
+To install the SDK as a script tag, add the following line to the `<head>` tag of your site on any pages you plan to use the SDK to personalize or track events:
+
+```html
+<script src="https://cdn.croct.io/js/v1/lib/plug.js?appId=<APP_ID>"></script>
+<script>croct.plug();</script>
+```
+
+You should replace the `<APP_ID>` placeholder with the respective App ID. For more information about the available options, see [`croct.plug`](docs/plug.md#plug).
+
+### Testing
+
+Before running the test suites, the development dependencies must be installed:
+
+```sh
+npm install
+```
+
+Then, to run all tests:
+
+```sh
+npm test
+```
+
+### License
+
+This project is released under the [MIT License](LICENSE).
+
+### Developer tools
 Get up and running with libraries, keys, and integration tools.
 
-## CQL - Contextual Query Language 
+### CQL - Contextual Query Language 
 programming language for non-developers
+
+Evaluator API Reference
+This reference documents all methods available in the Evaluator API and explains in detail how these methods work.
+
+Index
+evaluate
+evaluate
+This method evaluates an expression written in CQL.
+
+Check out our quick start guide for an introduction to what is CQL and how it works.
+
+ℹ️️ Note
+We currently impose a hard limit of 300 characters on the length of expression. We plan to remove this limitation in the near future.
+
+Signature
+The evaluation method has the following signature:
+
+croct.evaluator.evaluate(expression: string, options?: EvaluationOptions): Promise<JsonResult>
+These are the currently supported options:
+
+Option	Type	Description
+timeout	number	The maximum evaluation time in milliseconds. Once reached, the evaluator will abort the evaluator and reject the promise with a timeout error.
+attributes	JSON	This option represents a map of attributes to inject in the evaluation context. For example, passing the attributes {cities: ['New York', 'San Francisco']} you can reference them in expressions like context's cities include location's city.
+The return is a Promise that resolves to the evaluation result.
+
+Code Sample
+Here's a minimal example showing how evaluate an expression:
+
+croct.evaluator.evaluate('session is starting').then(console.log);
 
 https://github.com/croct-tech/plug-js/blob/master/docs/evaluator.md#evaluate
 
