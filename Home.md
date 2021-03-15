@@ -6,9 +6,9 @@ Let's go through an overview of what is necessary to integrate your app into Cro
 
 - [Integrating with Croct ](https://github.com/tharibpereira/mywork/wiki#integrating-with-croct)
 - [Croct SDK for Java](https://github.com/tharibpereira/mywork/wiki#croct-sdk-for-java)
-* Implementation process
-* Developer tools
-* CQL - Contextual Query Language
+- [Implementation process](https://github.com/tharibpereira/mywork/wiki/Home/_edit#implementation-process)
+- [Developer tools](https://github.com/tharibpereira/mywork/wiki/Home/_edit#developer-tools)
+- [CQL - Contextual Query Language](https://github.com/tharibpereira/mywork/wiki/Home/_edit#cql---contextual-query-language)
 
 ## Integrating with Croct 
 
