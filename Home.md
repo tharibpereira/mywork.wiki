@@ -1,8 +1,9 @@
+***
 <p align="center">
-   <img width="100%" alt="Croct" title="Croct" src="https://github.com/tharibpereira/mywork/commit/401f16f4678f25c939353023d1097aae81439ebe">
+   <img width="20%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/imagem1.jpg.JPG">
 </p>
 
-# Hi! Welcome to CroctLand
+# Welcome to CroctLand
 
 The Croct platform is designed with great care and attention so that you, developer or not, can focus on building the product and no longer on expensive customization infrastructure. The main focus is to drive conversion, improve the user experience and increase engagement, considering that the marketing, product, and engineering teams use Croct to generate revenue with more targeted messages and to increase the customer's short-term life value.
 
@@ -16,19 +17,14 @@ Let's go through an overview of what is necessary to integrate your app into Cro
 
 ## Integrating with Croct 
 
-The steps to integrate your application with Croct are common across all SDKs. We provide a variety of client, server, and mobile SDKs for you to use. To learn more about our SDK offerings, read Choosing an SDK.
+The steps to integrate your application with Croct are common across all SDKs. Using Plug JS with Croct you can collect, manage, and consume real-time data to fuel personalized experiences. 
 
-Plug JS is the easiest way to collect, manage, and consume real-time data to fuel personalized experiences. 
-A single line of code gives you a fully-featured devkit for building natively personalized applications.
+It's important to highlight that this integration demands `zero configuration`, so that the setup steps are no longer necessary; offers personalized experiences from static sites since `backend is no longer needed`; `fast queries` as the double-digit are in millisecond latency for real-time evaluations; facility to add and share new features via plugins with `fully extensible API`; `Type-Safe` method so typescript typings included, and, the last but not the least, `playground integration` meaning one-click to connect and no configuration needed.
 
-- **Zero configuration.** No setup steps required.
-- **No backend necessary.** Deliver personalized experiences from static sites.
-- **Fast queries.** Double-digit millisecond latency for real-time evaluations.
-- **Fully extensible API.** Easily add and share new features via plugins.
-- **Type-Safe.** Typescript typings included.
-- **Playground integration** One-click to connect, no configuration needed.
+> #### Food for Thought
+> A single line of code gives you a fully-featured devkit for building natively personalized applications.
 
-### Getting Started
+### Get Started with the Plug JS with Croct
 
 > 🏖️ **Just for your convenience**  
 > We will use CodePen throughout the tutorial to let you play with the examples right in your browser.
@@ -42,7 +38,7 @@ Follow the steps below to connect the playground with CodePen:
 
 <br />
 
-<p align="center">
+<p align="left">
     <img src="https://user-images.githubusercontent.com/943036/99390593-a8242780-28b7-11eb-8966-761aea2b3b3d.gif" alt="Connecting" title="Connecting" width="600" />
 </p>
 
@@ -90,18 +86,26 @@ Try clicking _"👋 Say Hey"_, and you should see a personalized greeting.
 🎉 **Congratulations!** You have successfully implemented your first personalization feature using Croct. For a more 
 in-depth walk-through, check out our [quick start guide](docs/quick-start.md). 
 
-## Croct SDK for Java
-
-
 ## Implementation process
 
-The implementation process consists of gathering data, defining a personalization strategy and goal, and implementing. The first step is gathering the information that will fuel the personalization engine – it’s common to all other steps. The second step is defining the audience, whether it will be an experiment or not (like an A/B test), what will be personalized, and which metrics will help to measure the outcome of the personalization. The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
+The implementation process consists of 
+gathering data, 
+defining a personalization strategy and goal, and 
+implementing. 
 
-## Installation
+The first step is gathering the information that will fuel the personalization engine – it’s common to all other steps. 
+
+The second step is defining the audience, whether it will be an experiment or not (like an A/B test), what will be personalized, and which metrics will help to measure the outcome of the personalization. 
+
+The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
+
+## Croct SDK for Java
+
+### Installation
 
 There are two ways to install the Croct SDK: 
 
-### NPM
+#### NPM
 
 The recommended way to install the SDK is via [NPM](https://npmjs.com). It pairs nicely with module bundlers such as 
 Webpack or Browserify and includes Typescript typings.
