@@ -24,7 +24,7 @@ It's important to highlight that this integration demands `zero configuration`, 
 > #### Food for Thought
 > A single line of code gives you a fully-featured devkit for building natively personalized applications.
 
-### Get Started with the Plug JS with Croct
+#### Get Started with the Plug JS with Croct
 
 > 🏖️ **Just for your convenience**  
 > We will use CodePen throughout the tutorial to let you play with the examples right in your browser.
