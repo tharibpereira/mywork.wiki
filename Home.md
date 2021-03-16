@@ -88,14 +88,25 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 
 ## Implementation process
 
-The implementation process consists of 
-gathering data, 
-defining a personalization strategy and goal, and 
-implementing. 
+<p align="center">
+   <img width="60%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/Implementation_process.JPG">
+</p>
 
-The first step is gathering the information that will fuel the personalization engine – it’s common to all other steps. 
+The implementation process consists of 
+* gathering data 
+* defining a personalization strategy and goal
+* implementing
+
+The first step is gathering the information that will fuel the personalization engine. It means that it's time to acquire knowledge and to support the planning of Croct's work to become more fully inclusive. It is important to look at available facts and stakeholder perspectives to understand the purpose of what you are working at. 
+
+Righ! You have the information, but what do you have to do with it? 
+
+More important than gathering the information is analyzing it. The results from your information-gathering work will require some interpretation of the data, especially in regards to the stakeholder perspectives.
 
 The second step is defining the audience, whether it will be an experiment or not (like an A/B test), what will be personalized, and which metrics will help to measure the outcome of the personalization. 
+
+Developing a clear understanding target audience may be the most important thing you do as a developer. Your target audience informs all elements of your work strategy.
+
 
 The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
 
