@@ -93,22 +93,32 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 </p>
 
 The implementation process consists of 
-* gathering data 
-* defining a personalization strategy and goal
-* implementing
+* [Gathering Data](https://github.com/tharibpereira/mywork/wiki/Home/_edit#gathering-the-information)
+* [Defining your Audience](https://github.com/tharibpereira/mywork/wiki/Home/_edit#defining-your-audience)
+* [Implementing](https://github.com/tharibpereira/mywork/wiki/Home/_edit#the-last-step-is-actually-implementing-the-personalization-and-eventually-the-tracking-to-measure-the-results)
 
-The first step is gathering the information that will fuel the personalization engine. It means that it's time to acquire knowledge and to support the planning of Croct's work to become more fully inclusive. It is important to look at available facts and stakeholder perspectives to understand the purpose of what you are working at. 
+### Gathering the information
+Gather the information will fuel the personalization engine. It means that it's time to acquire knowledge and to support the planning of Croct's work to become more fully inclusive. It is important to look at available facts and stakeholder perspectives to understand the purpose of what you are working at. 
 
-Righ! You have the information, but what do you have to do with it? 
+Righ! You have the information, but what do I do with it? 
 
 More important than gathering the information is analyzing it. The results from your information-gathering work will require some interpretation of the data, especially in regards to the stakeholder perspectives.
 
-The second step is defining the audience, whether it will be an experiment or not (like an A/B test), what will be personalized, and which metrics will help to measure the outcome of the personalization. 
+### Defining your audience
+Developing a clear understanding target audience may be the most important thing you do. Your target audience informs all elements of your work strategy.
 
-Developing a clear understanding target audience may be the most important thing you do as a developer. Your target audience informs all elements of your work strategy.
+The kick-off is asking the following questions:
 
+> **Who do I want to reach?**
+> Whatever the purpose of your public engagement activities, it is important to define which groups you want to reach. The more tightly these are defined, the easier it will be to develop activities that are relevant, enjoyable and use appropriate communication styles.
 
-The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
+> **Why do I want to reach them?**
+> Consider your motives and why you feel this group should be targeted. Knowing why you want to reach a particular group can provide insights that will help develop an effective event.
+
+> **Why should they be interested in my activity?**
+> Successful events rely on finding a spark or point of relevance that engages the audience. Consider why a particular group would be interested in your findings – this will help you tailor your event to their interests and needs. 
+
+### The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
 
 ## Croct SDK for Java
 
