@@ -10,8 +10,8 @@ The Croct platform is designed with great care and attention so that you, develo
 Let's go through an overview of what is necessary to integrate your app into Croct's in the blink of an eye.
 
 - [Integrating with Croct ](https://github.com/tharibpereira/mywork/wiki#integrating-with-croct)
-- [Croct SDK for Java](https://github.com/tharibpereira/mywork/wiki#croct-sdk-for-java)
 - [Implementation process](https://github.com/tharibpereira/mywork/wiki/Home/_edit#implementation-process)
+- [Croct SDK for Java](https://github.com/tharibpereira/mywork/wiki#croct-sdk-for-java)
 - [Developer tools](https://github.com/tharibpereira/mywork/wiki/Home/_edit#developer-tools)
 - [CQL - Contextual Query Language](https://github.com/tharibpereira/mywork/wiki/Home/_edit#cql---contextual-query-language)
 
@@ -89,13 +89,13 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 ## Implementation process
 
 <p align="center">
-   <img width="60%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/Implementation_process.JPG">
+   <img width="70%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/Implementation_process.JPG">
 </p>
 
 The implementation process consists of 
 * [Gathering Data](https://github.com/tharibpereira/mywork/wiki/Home/_edit#gathering-the-information)
 * [Defining your Audience](https://github.com/tharibpereira/mywork/wiki/Home/_edit#defining-your-audience)
-* [Implementing](https://github.com/tharibpereira/mywork/wiki/Home/_edit#the-last-step-is-actually-implementing-the-personalization-and-eventually-the-tracking-to-measure-the-results)
+* [Implementing the Personalization](https://github.com/tharibpereira/mywork/wiki/Home/_edit#the-last-step-is-actually-implementing-the-personalization-and-eventually-the-tracking-to-measure-the-results)
 
 ### Gathering the information
 Gather the information will fuel the personalization engine. It means that it's time to acquire knowledge and to support the planning of Croct's work to become more fully inclusive. It is important to look at available facts and stakeholder perspectives to understand the purpose of what you are working at. 
@@ -118,7 +118,9 @@ The kick-off is asking the following questions:
 > **Why should they be interested in my activity?**
 > Successful events rely on finding a spark or point of relevance that engages the audience. Consider why a particular group would be interested in your findings – this will help you tailor your event to their interests and needs. 
 
-### The last step is actually implementing the personalization and, eventually, the tracking to measure the results.
+### Implementing the Personalization
+
+To understand the implementation process, check out the next section [Croct SDK for Java](https://github.com/tharibpereira/mywork/wiki/Home/_edit#croct-sdk-for-java).
 
 ## Croct SDK for Java
 
