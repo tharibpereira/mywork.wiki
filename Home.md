@@ -89,7 +89,7 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 ## Implementation process
 
 <p align="center">
-   <img width="70%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/Implementation_process_2.JPG">
+   <img width="60%" alt="Plug JS" title="Plug JS" src="https://github.com/tharibpereira/mywork/blob/main/Implementation_process_2.JPG">
 </p>
 
 The implementation process consists of 
