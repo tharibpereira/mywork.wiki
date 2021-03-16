@@ -16,40 +16,9 @@ Let's go through an overview of what is necessary to integrate your app into Cro
 
 ## CQL - Contextual Query Language 
 
-It's an intuitive query language that allows anyone - even those who never touched code before - to query information and make decisions without dealing with code, data processing, or other complicated stuff. 
-For example, page's title is a valid CQL expression that tells you the title of the page the user is currently viewing. Similarly, user's name will tell you the name of the user using your app. Simple as that.
-So it's like SQL, but for non-developers?
-You could say that, yes.
+CQL is an intuitive query language that allows anyone to query information and make decisions without dealing with code, data processing, or other complicated stuff. The design objective is that queries be human readable and writable, and that the language be intuitive while maintaining the expressiveness of more complex languages.
 
-CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step.
-
-CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step.
-
-CQL expressions are self-explanatory
-user's age is greater than 18
-The example above shows a boolean expression, meaning that the result will be either true or false depending on whether the user is older than 18 or not.
-
-For developers, CQL serves as an abstraction layer between the application and the underlying personalization infrastructure:
-
-user is returning and location's state is "California"
-In the previous example, note that there are multiple ways for obtaining the visitor's location, such as the IP address or GPS coordinates. Although GPS coordinates provide more accurate information than the IP address, it depends on the user granting permission to the application to use the location service.
-
-That's where CQL shines. You define the business rules, and the personalization engine takes care of the tedious work for you, such as managing permissions and selecting the best location source in the previous example.
-
-Plus, it opens up new horizons for connecting 3rd party data providers to your personalization data layer:
-
-Score synchronized with your CRM
-user's score
-
-Verified using your anti-fraud solution of choice
-user is a fraud
-Things get even more powerful when you realize that you can use the same context to run machine learning models in real-time. You will soon be able to perform AI-powered evaluations like the following:
-
-It doesn't seem as complex as designing, training, and running ML models, does it?
-user is churning
-Because it is textual, you can use the same expression everywhere: straight in the code, playground, WordPress, or any other platform integrated with Croct.
-
-In the next sections, we will explore how we can use CQL to craft personalized user journeys that inspire long-term, value-driven customer relationships.
+CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step. Its expressions are self-explanatory.
 
 ## Integrating with Croct 
 
@@ -113,7 +82,7 @@ in-depth walk-through, check out our [quick start guide](docs/quick-start.md).
 </p>
 
 The implementation process consists of: 
-* [Gathering Data](https://github.com/tharibpereira/mywork/wiki/Home/_edit#gathering-the-information)
+* [Gathering the information](https://github.com/tharibpereira/mywork/wiki/Home/_edit#gathering-the-information)
 * [Defining your Audience](https://github.com/tharibpereira/mywork/wiki/Home/_edit#defining-your-audience)
 * [Implementing the Personalization](https://github.com/tharibpereira/mywork/wiki/Home/_edit#the-last-step-is-actually-implementing-the-personalization-and-eventually-the-tracking-to-measure-the-results)
 
