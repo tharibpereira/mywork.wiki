@@ -9,11 +9,47 @@ The Croct platform is designed with great care and attention so that you, develo
 
 Let's go through an overview of what is necessary to integrate your app into Croct's in the blink of an eye.
 
+- [CQL - Contextual Query Language](https://github.com/tharibpereira/mywork/wiki/Home/_edit#cql---contextual-query-language)
 - [Integrating with Croct ](https://github.com/tharibpereira/mywork/wiki#integrating-with-croct)
 - [Implementation process](https://github.com/tharibpereira/mywork/wiki/Home/_edit#implementation-process)
 - [Croct SDK for Java](https://github.com/tharibpereira/mywork/wiki#croct-sdk-for-java)
-- [Developer tools](https://github.com/tharibpereira/mywork/wiki/Home/_edit#developer-tools)
-- [CQL - Contextual Query Language](https://github.com/tharibpereira/mywork/wiki/Home/_edit#cql---contextual-query-language)
+
+## CQL - Contextual Query Language 
+
+It's an intuitive query language that allows anyone - even those who never touched code before - to query information and make decisions without dealing with code, data processing, or other complicated stuff. 
+For example, page's title is a valid CQL expression that tells you the title of the page the user is currently viewing. Similarly, user's name will tell you the name of the user using your app. Simple as that.
+So it's like SQL, but for non-developers?
+You could say that, yes.
+
+CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step.
+
+CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step.
+
+CQL expressions are self-explanatory
+user's age is greater than 18
+The example above shows a boolean expression, meaning that the result will be either true or false depending on whether the user is older than 18 or not.
+
+For developers, CQL serves as an abstraction layer between the application and the underlying personalization infrastructure:
+
+user is returning and location's state is "California"
+In the previous example, note that there are multiple ways for obtaining the visitor's location, such as the IP address or GPS coordinates. Although GPS coordinates provide more accurate information than the IP address, it depends on the user granting permission to the application to use the location service.
+
+That's where CQL shines. You define the business rules, and the personalization engine takes care of the tedious work for you, such as managing permissions and selecting the best location source in the previous example.
+
+Plus, it opens up new horizons for connecting 3rd party data providers to your personalization data layer:
+
+Score synchronized with your CRM
+user's score
+
+Verified using your anti-fraud solution of choice
+user is a fraud
+Things get even more powerful when you realize that you can use the same context to run machine learning models in real-time. You will soon be able to perform AI-powered evaluations like the following:
+
+It doesn't seem as complex as designing, training, and running ML models, does it?
+user is churning
+Because it is textual, you can use the same expression everywhere: straight in the code, playground, WordPress, or any other platform integrated with Croct.
+
+In the next sections, we will explore how we can use CQL to craft personalized user journeys that inspire long-term, value-driven customer relationships.
 
 ## Integrating with Croct 
 
@@ -21,42 +57,24 @@ The steps to integrate your application with Croct are common across all SDKs. U
 
 It's important to highlight that this integration demands `zero configuration`, so that the setup steps are no longer necessary; offers personalized experiences from static sites since `backend is no longer needed`; `fast queries` as the double-digit are in millisecond latency for real-time evaluations; facility to add and share new features via plugins with `fully extensible API`; `Type-Safe` method so typescript typings included, and, the last but not the least, `playground integration` meaning one-click to connect and no configuration needed.
 
-> #### Food for Thought
-> A single line of code gives you a fully-featured devkit for building natively personalized applications.
+_A single line of code gives you a fully-featured devkit for building natively personalized applications._
 
-#### Get Started with the Plug JS with Croct
+### Get Started with the Plug JS with Croct
 
-> 🏖️ **Just for your convenience**  
-> We will use CodePen throughout the tutorial to let you play with the examples right in your browser.
+We suggest using CodePen throughout the tutorial to let you play with the examples right in your browser.
 
-Follow the steps below to connect the playground with CodePen:
+To connect the playground with CodePen:
 
 1. [Open the playground](http://play.croct.com/)
 2. Click on the _"Don't have an API Key?"_ link to proceed in sandbox mode
 3. Enter the URL `https://codepen.io/pen`
 4. Click on _"Let's play!"_
 
-<br />
+_Note: You will typically use an API key to connect to your development, staging, or production environments in real cases, but you can also use a local URL, such as `https://localhost/myapp`._
 
-<p align="left">
-    <img src="https://user-images.githubusercontent.com/943036/99390593-a8242780-28b7-11eb-8966-761aea2b3b3d.gif" alt="Connecting" title="Connecting" width="600" />
-</p>
+It's your turn! Try evaluating the expression ```user is returning```. When clicking on the _Evaluate_ button, you will see the result at the bottom of the page, which is either `true` or `false` depending on whether it is the first time playing with this example.
 
-> 💡️ **Hint**  
-> You will typically use an API key to connect to your development, staging, or production environments in real cases,
-> but you can also use a local URL, such as `https://localhost/myapp`.
-
-Now, try evaluating the expression below:
-
-```
-user is returning
-```
-
-After clicking on the _Evaluate_ button, you will see the result at the bottom of the page, which is either `true` or 
-`false` depending on whether it is the first time playing with this example.
-
-Let's now implement our first personalization feature. Click on the three-dots icon on the editor's top right corner 
-and select _"Open in CodePen"_. Then, copy the code below and paste into the HTML panel:
+To implement your first personalization feature click on the three-dots icon on the editor's top right corner and select _"Open in CodePen"_. Then, copy the code below and paste it into the HTML panel:
 
 ```html
 <button onclick="hey()">👋 Say hey</button>
@@ -85,6 +103,8 @@ Try clicking _"👋 Say Hey"_, and you should see a personalized greeting.
 
 🎉 **Congratulations!** You have successfully implemented your first personalization feature using Croct. For a more 
 in-depth walk-through, check out our [quick start guide](docs/quick-start.md). 
+
+
 
 ## Implementation process
 
@@ -175,42 +195,3 @@ npm test
 ### License
 
 This project is released under the [MIT License](LICENSE).
-
-## Developer tools
-
-
-## CQL - Contextual Query Language 
-programming language for non-developers
-
-It's an intuitive query language that allows anyone - even those who never touched code before - to query information and make decisions without dealing with code, data processing, or other complicated stuff.
-For example, page's title is a valid CQL expression that tells you the title of the page the user is currently viewing. Similarly, user's name will tell you the name of the user using your app. Simple as that.
-So it's like SQL, but for non-developers?
-You could say that, yes.
-
-CQL makes it easy for everyone to write simple or sophisticated conditions in plain English in such a way that developers can use it directly in the code without any additional step.
-
-# CQL expressions are self-explanatory
-user's age is greater than 18
-The example above shows a boolean expression, meaning that the result will be either true or false depending on whether the user is older than 18 or not.
-
-For developers, CQL serves as an abstraction layer between the application and the underlying personalization infrastructure:
-
-user is returning and location's state is "California"
-In the previous example, note that there are multiple ways for obtaining the visitor's location, such as the IP address or GPS coordinates. Although GPS coordinates provide more accurate information than the IP address, it depends on the user granting permission to the application to use the location service.
-
-That's where CQL shines. You define the business rules, and the personalization engine takes care of the tedious work for you, such as managing permissions and selecting the best location source in the previous example.
-
-Plus, it opens up new horizons for connecting 3rd party data providers to your personalization data layer:
-
-# Score synchronized with your CRM
-user's score
-
-# Verified using your anti-fraud solution of choice
-user is a fraud
-Things get even more powerful when you realize that you can use the same context to run machine learning models in real-time. You will soon be able to perform AI-powered evaluations like the following:
-
-# It doesn't seem as complex as designing, training, and running ML models, does it?
-user is churning
-Because it is textual, you can use the same expression everywhere: straight in the code, playground, WordPress, or any other platform integrated with Croct.
-
-In the next sections, we will explore how we can use CQL to craft personalized user journeys that inspire long-term, value-driven customer relationships.
