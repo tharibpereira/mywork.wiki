@@ -36,11 +36,11 @@ groups
 
 ### 3. Send Slack message to affected user
 
-> Your AWS permissions have been temporarily suspended pending an investigation into a possible compromise. If you have questions about this, please get in touch with. Please keep the incident private until all-clear from Infosec.
+_Your AWS permissions have been temporarily suspended pending an investigation into a possible compromise. If you have questions about this, please get in touch with. Please keep the incident private until all-clear from Infosec._
 
 ### 4. Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
 
-> There have been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"
+_There have been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
 
 ### 5. Revoke the affected AWS credentials:
 
