@@ -1,3 +1,8 @@
+***
+<p align="center">
+   <img width="20%" alt="Plug JS" title="Plug JS" src=>
+</p>
+
 # Leakage of AWS credentials
 
 ## How to make sure an attack on the website or app is not happening?
