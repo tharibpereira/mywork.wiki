@@ -1,5 +1,5 @@
 ***
-<p align="left">
+<p align="center">
    <img width="15%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Image_1.png>
 </p>
 
