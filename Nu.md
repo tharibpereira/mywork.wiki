@@ -1,6 +1,6 @@
 ***
 <p align="center">
-   <img width="10%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Nu.png>
+   <img width="10%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Image_1.png>
 </p>
 
 # Leakage of AWS credentials
