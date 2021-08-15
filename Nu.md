@@ -2,16 +2,15 @@
 
 Learn how to to make sure an attack to the website or app is either contained or prevented.
 
-Procedure
 1. Remove all permissions from affected AWS user without revoking credentials:
-a. Find a person with the ability to administer IAM permissions:
-b. nu sec iam show group infosec-permissions-admin
-c. Ask them to remove all inline policies from the affected IAM user
-d. nu iam disallow <user> Source
-e. Ask then to find all IAM groups for the affected user, and remove the user from all
-groups
-f. nu sec iam show <user>
-g. nu sec iam remove <user> <groups>
+> Find a person with the ability to administer IAM permissions:
+> nu sec iam show group infosec-permissions-admin
+> Ask them to remove all inline policies from the affected IAM user
+> nu iam disallow <user> Source
+> Ask then to find all IAM groups for the affected user, and remove the user from all groups
+> nu sec iam show <user>
+> nu sec iam remove <user> <groups>
+
 2. Communicate to relevant stakeholders
 3. Send Slack message to affected user
 a. "Your AWS permissions has been temporarily suspended pending an investigation
