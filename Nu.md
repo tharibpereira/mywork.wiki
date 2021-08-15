@@ -3,21 +3,28 @@
 </p>
 
 # Leakage of AWS credentials
+Learn to make sure an attack on the website or app is not happening.
 
-How to make sure an attack on the website or app is not happening?
+This guide demonstrates how to... For demonstration purposes, we’ll build ... to people looking for a place to rent. You can use the concepts covered in this guide in other applications as well. You can see a complete onboarding flow in action in our sample end-to-end Express integration.
 
-The easiest way to .... is using ... tool. Download and install Maven first if you don’t already have it on your system, then use the following instructions to build the reference documentation.
+Prerequisites
+.
+.
+.
+
+
+***
 
 ### 1. Remove all permissions from the affected AWS user.
-**a.** Find a person with the ability to administer IAM permissions. To do so, on the command line, type the following:
+**Step 1.1.** Find a person with the ability to administer IAM permissions. To do so, on the command line, type the following:
 
 `nu sec iam show group infosec-permissions-admin`
 
-**b.** Ask them to remove all inline policies from the affected IAM user
+**Step 1.2.** Ask them to remove all inline policies from the affected IAM user
 
 `nu iam disallow <user> Source`
 
-**c.** Ask then to find all IAM groups for the affected user, and remove the user from all
+**Step 1.3.** Ask then to find all IAM groups for the affected user, and remove the user from all
 groups
 
 `nu sec iam show <user>`
