@@ -1,5 +1,7 @@
 # Leakage of AWS credentials
 
+Learn how to to make sure an attack to the website or app is either contained or prevented.
+
 Procedure
 1. Remove all permissions from affected AWS user without revoking credentials:
 a. Find a person with the ability to administer IAM permissions:
