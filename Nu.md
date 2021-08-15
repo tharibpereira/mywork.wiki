@@ -1,15 +1,8 @@
 # Leakage of AWS credentials
 
-Learn how to to make sure an attack to the website or app is either contained or prevented.
+Learn how to make sure an attack on the website or app is not happening.
 
-1. Remove all permissions from affected AWS user without revoking credentials:
-* Find a person with the ability to administer IAM permissions:
-* nu sec iam show group infosec-permissions-admin
-* Ask them to remove all inline policies from the affected IAM user
-* nu iam disallow <user> Source
-* Ask then to find all IAM groups for the affected user, and remove the user from all groups
-* nu sec iam show <user>
-* nu sec iam remove <user> <groups>
+The first step is to remove all permissions from the affected AWS user but taking great care to not cancel their credentials. To do so, use the command `nu sec iam show group infosec-permissions-admin` to find a person with the ability to administer IAM permissions and ask this person to execute `nu iam disallow <user> Source` to remove all inline policies from the affected IAM user and then `nu sec iam show <user>` `nu sec iam remove <user> <groups>` to find all IAM groups for the affected user, and remove the user from all groups
 
 2. Communicate to relevant stakeholders
 
