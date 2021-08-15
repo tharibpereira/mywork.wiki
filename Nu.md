@@ -2,7 +2,7 @@
 
 Learn how to to make sure an attack to the website or app is either contained or prevented.
 
-## 1. Remove all permissions from affected AWS user without revoking credentials:
+1. Remove all permissions from affected AWS user without revoking credentials:
 Find a person with the ability to administer IAM permissions:
 nu sec iam show group infosec-permissions-admin
 Ask them to remove all inline policies from the affected IAM user
@@ -11,20 +11,20 @@ Ask then to find all IAM groups for the affected user, and remove the user from 
 nu sec iam show <user>
 nu sec iam remove <user> <groups>
 
-## 2. Communicate to relevant stakeholders
+2. Communicate to relevant stakeholders
 
-## 3. Send Slack message to affected user
+3. Send Slack message to affected user
 a. "Your AWS permissions has been temporarily suspended pending an investigation
 into a possible compromise. If you have questions about this, please get in touch with.
 Please keep the incident private until all clear from Infosec"
 
-## 4. Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
+4. Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
 a. "There has been wrongful activity using this engineer's AWS account, please inform
 them that permissions associated with it have been temporarily blocked. Direct them to
 further understand the incident . Please advise them to keep the incident private until
 all clear from Infosec"
 
-## 5. Revoke the affected AWS credentials:
+5. Revoke the affected AWS credentials:
 A security incident related to the leakage of AWS credentials has been identified by Infosec.
 An Incident Lead, determined by Infosec, is articulating the steps below to make sure an
 attack is either contained or prevented. The context of the leaked key may or may not be
