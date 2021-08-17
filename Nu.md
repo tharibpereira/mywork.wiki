@@ -7,28 +7,32 @@
 
 This guide demonstrates how to contain or prevent an attack on our systems. For demonstration purposes, we’ll build the sequence of actions that has to be followed if an incident related to the leakage of AWS credentials happens. You can see the complete flow in our incident diagram.
 
-## 1. Remove all permissions from the affected AWS user.
-When the leakage of credentials is identified, the first action that must be taken is to remove all permissions from the affected users. Follow the steps below to learn how to remove these permissions without revoking the credentials. 
+## 1. Remove permissions
+When the leakage of credentials is identified, the first action that must be taken is to remove all permissions from the affected users. 
 
-Find the group of administrators that can help you during the removal of these permissions. Use the command `nu sec iam show group infosec-permissions-admin` to have the list of people with the ability to administer IAM permissions. 
+**IAM permissions administrators**
 
-Every person on the list is able to help you with the next steps. 
+Find the group of administrators that can help you during the removal of the permissions. Use the command `nu sec iam show group infosec-permissions-admin` to have the list of people with the ability to administer IAM permissions. Every person on this list is able to help you with the next steps. 
 
-Contact the person chosen from the and ask him/her to execute the command `nu iam disallow <user> Source` to remove all inline policies from the affected IAM user. 
+**Inline policies and user removal**
 
-With all inline policies removed ask him/her to execute first the command `nu sec iam show <user>` to find all IAM groups for the affected user and then `nu sec iam remove <user> <groups>` to remove the user from all groups. (using the AWS console)
+Contact one of the administrators from the list and ask him/her to follow the next steps executing the commands mentioned in each one.
+
+1. Remove all inline policies from the affected IAM user: `nu iam disallow <user> Source`
+2. Find all IAM groups for the affected user: `nu sec iam show <user>`
+3. Remove the user from all groups: `nu sec iam remove <user> <groups>`
 
 ## 2. Communication
 
-Inform the stakeholders affected
-Let all stakeholders affected know about the removal of their credentials.
+Every person affected must be aware of the incident. Find below the communication text to be sent to each group.
 
-Send Slack message to the affected user
-Use Slack to inform every user affected. 
+* Stakeholders
+
+* Users (Slack) 
 
 _Your AWS permissions have been temporarily suspended pending an investigation into a possible compromise. If you have questions about this, please get in touch with. Please keep the incident private until all-clear from Infosec._
 
-Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
+* Tech Manager/Eng Manager (via their Slack profile)
 
 _There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
 
