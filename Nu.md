@@ -24,7 +24,7 @@ Use the command `nu sec iam show group infosec-permissions-admin` to have the li
 Ask this person to execute the command `nu iam disallow <user> Source` to remove all inline policies from the affected IAM user. 
 
 ### Step 1.3: Find all IAM groups
-With all inline policies removed ask the administrator to execute first the command `nu sec iam show <user>` to find all IAM groups for the affected user and then `nu sec iam remove <user> <groups>` to remove the user from all groups.
+With all inline policies removed ask the administrator to execute first the command `nu sec iam show <user>` to find all IAM groups for the affected user and then `nu sec iam remove <user> <groups>` to remove the user from all groups. (using the AWS console)
 
 ## 2. Inform the stakeholders affected
 Let all stakeholders affected know about the removal of their credentials.
@@ -37,14 +37,6 @@ _Your AWS permissions have been temporarily suspended pending an investigation i
 ## 4. Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
 
 _There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
-
-## 5. Revoke the affected AWS credentials:
-
-## 6. Find a person with the ability to administer IAM permissions:
-
-`nu sec iam show group infosec-permissions-admin`
-
-## 7. Ask them to disable/delete the affected credentials using the AWS console
 
 ## 8. Generate new credentials
 
