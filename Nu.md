@@ -15,7 +15,7 @@ This guide demonstrates how to contain or prevent an attack on our systems. For 
 * 
 
 ## 1. Remove all permissions from the affected AWS user.
-When the leakage of credentials is identified, the first action that must be taken is removing all permissions from the affected users. The steps below will show you how to remove these permissions without revoking the credentials. 
+When the leakage of credentials is identified, the first action that must be taken is to remove all permissions from the affected users. The steps below will show you how to remove these permissions without revoking the credentials. 
 
 ### Step 1.1: IAM permissions responsible
 Use the command `nu sec iam show group infosec-permissions-admin` to have the list of people with the ability to administer IAM permissions. 
@@ -24,17 +24,19 @@ Use the command `nu sec iam show group infosec-permissions-admin` to have the li
 Ask this person to execute the command `nu iam disallow <user> Source` to remove all inline policies from the affected IAM user. 
 
 ### Step 1.3: Find all IAM groups
-With all inline policies removed ask the administrator to execute first the command `nu sec iam show <user>` to find all IAM groups for the affected user and then `nu sec iam remove <user> <groups>` to remove the user from all groups
+With all inline policies removed ask the administrator to execute first the command `nu sec iam show <user>` to find all IAM groups for the affected user and then `nu sec iam remove <user> <groups>` to remove the user from all groups.
 
-## 2. Communicate to relevant stakeholders
+## 2. Inform the stakeholders affected
+Let all stakeholders affected know about the removal of their credentials.
 
-## 3. Send Slack message to affected user
+## 3. Send Slack message to the affected user
+Use Slack to inform every user affected. 
 
 _Your AWS permissions have been temporarily suspended pending an investigation into a possible compromise. If you have questions about this, please get in touch with. Please keep the incident private until all-clear from Infosec._
 
 ## 4. Send Slack message to Tech Manager/Eng Manager's person via their Slack profile
 
-_There have been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
+_There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
 
 ## 5. Revoke the affected AWS credentials:
 
