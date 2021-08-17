@@ -3,7 +3,7 @@
 </p>
 
 # Leakage of AWS credentials
-Learn to make sure an attack on the website or app is not happening.
+Learn how to make sure an attack on the website or app is not happening.
 
 This guide demonstrates how to... For demonstration purposes, we’ll build ... to people looking for a place to rent. You can use the concepts covered in this guide in other applications as well. You can see a complete onboarding flow in action in our sample end-to-end Express integration.
 
@@ -16,15 +16,17 @@ Prerequisites
 ***
 
 ### 1. Remove all permissions from the affected AWS user.
+_When a user (seller or service provider) signs up on your platform, create a user Account (referred to as a connected account) so you can accept payments and move funds to their bank account. Connected accounts represent your users in the Stripe API and help collect the information required to verify the user’s identity. In our home-rental example, the connected account represents the homeowner._
+
 **Step 1.1.** Find a person with the ability to administer IAM permissions. To do so, on the command line, type the following:
 
 `nu sec iam show group infosec-permissions-admin`
 
-**Step 1.2.** Ask them to remove all inline policies from the affected IAM user
+**Step 1.2.** Ask this person to remove all inline policies from the affected IAM user
 
 `nu iam disallow <user> Source`
 
-**Step 1.3.** Ask then to find all IAM groups for the affected user, and remove the user from all
+**Step 1.3.** Now ask him/her to find all IAM groups for the affected user, and remove the user from all
 groups
 
 `nu sec iam show <user>`
