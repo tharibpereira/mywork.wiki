@@ -22,11 +22,9 @@ Contact one of the administrators from the list and ask him/her to follow the ne
 2. Find all IAM groups for the affected user: `nu sec iam show <user>`
 3. Remove the user from all groups: `nu sec iam remove <user> <groups>`
 
-## 2. Communication
+## 2. Stakeholders Communication
 
 Every person affected must be aware of the incident. Use [Slack](https://slack.com) to get in touch with each group of people and find the communication pattern below.
-
-* Stakeholders
 
 * Users:
 
@@ -43,7 +41,12 @@ _Best wishes!_
 
 * Tech Manager/Eng Manager (via their Slack profile)
 
-_There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
+_Hi Ron! I hope you're having a great day,_
+_I'm reaching out because of a possible security incident related to credentials identified by our Infosec team._
+_We identified that there has been wrongful activity using Harry's and Hermione's AWS account, so we suspended all AWS permissions affected temporarily until we are 100% sure that every credential is safe_
+_We count on you to inform them about this incident and advise them to keep the incident private until all-clear from Infosec._
+_Please let me know if you have any questions._
+_Thank you!_
 
 ## 3. Generate new credentials
 
