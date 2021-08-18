@@ -36,7 +36,7 @@ _Best wishes!_
 
 
 <p align="left">
-   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/User_communication.PNG>
+   <img width="70%" alt="Plug JS" title="Plug JS" src=>
 </p>
 
 * Tech Manager/Eng Manager (via their Slack profile)
@@ -47,6 +47,10 @@ _We identified that there has been wrongful activity using Harry's and Hermione'
 _We count on you to inform them about this incident and advise them to keep the incident private until all-clear from Infosec._
 _Please let me know if you have any questions._
 _Thank you!_
+
+<p align="left">
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_Manager.PNG>
+</p>
 
 ## 3. Generate new credentials
 
