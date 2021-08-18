@@ -26,41 +26,53 @@ Contact one of the administrators from the list and ask him/her to follow the ne
 
 Every person affected must be aware of the incident. Use [Slack](https://slack.com) to get in touch with each group of people and find the communication pattern below.
 
-* Users:
+**Users**
 
-_Hi Luna! I hope you're having a great day,_
-_I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe._
-_As we are still investigating the incident, we kindly ask you to keep it private until we have the all-clear from the Infosec team._
-_Please let me know if you have any questions._
-_Best wishes!_
+```
+Hi ***! I hope you're having a great day,
 
+I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe.
 
-<p align="left">
-   <img width="70%" alt="Plug JS" title="Plug JS" src=>
+As we are still investigating the incident, we kindly ask you to keep it private until we have the all-clear from the Infosec team.
+
+Please let me know if you have any questions.
+
+Best wishes!
+```
+
+<p align="center">
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_User.PNG>
 </p>
 
-* Tech Manager/Eng Manager (via their Slack profile)
+**Tech/Eng Manager**
 
-_Hi Ron! I hope you're having a great day,_
-_I'm reaching out because of a possible security incident related to credentials identified by our Infosec team._
-_We identified that there has been wrongful activity using Harry's and Hermione's AWS account, so we suspended all AWS permissions affected temporarily until we are 100% sure that every credential is safe_
-_We count on you to inform them about this incident and advise them to keep the incident private until all-clear from Infosec._
-_Please let me know if you have any questions._
-_Thank you!_
+```
+Hi ***! I hope you're having a great day,
 
-<p align="left">
+I'm reaching out because of a possible security incident related to credentials identified by our Infosec team.
+
+We identified that there has been wrongful activity using ***' AWS account, so we suspended all AWS permissions affected temporarily until we are 100% sure that every credential is safe.
+
+We count on you to inform them about the incident and, also, advise them to keep the incident private until all-clear from Infosec.
+Please let me know if you have any questions.
+
+Best wishes!
+```
+
+
+<p align="center">
    <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_Manager.PNG>
 </p>
 
 ## 3. Generate new credentials
+The last part of our incident solving activity is to generate new credentials to the affected people.
 
-**Generate a new keypair via AWS console**
+1. Open AWS console and generate a new keypair
 
-**Communication**
-Send keypair to affected Nubanker via Slack direct message
 
-Along with the key pair, instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`).
-One option is to use `nudev ./setupnu.sh`
+
+2. Send keypair to affected Nubanker via Slack direct message and instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`). One option is to use `nudev ./setupnu.sh`
+
 
 https://github.com/nubank/nudev/blob/master/setupnu.sh or https://github.com/nubank/nu-setup
 https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html
