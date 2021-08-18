@@ -65,14 +65,17 @@ Best wishes!
 </p>
 
 ## 3. Generate new credentials
-The last part of our incident solving activity is to generate new credentials to the affected people.
+The last part of our incident solving activity is to generate new [credentials](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html) for the affected people.
 
-1. Open AWS console and generate a new keypair
+**Generate a new key pair**
 
+Use AWS console to [Create Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#having-ec2-create-your-key-pair)
 
+**Communicate the Nubankers**
 
-2. Send keypair to affected Nubanker via Slack direct message and instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`). One option is to use `nudev ./setupnu.sh`
+Send the keypair to the affected Nubankers via [Slack](https://slack.com/) direct message. Use the message pattern below:
+
+instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`). One option is to use `nudev ./setupnu.sh`
 
 
 https://github.com/nubank/nudev/blob/master/setupnu.sh or https://github.com/nubank/nu-setup
-https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html
