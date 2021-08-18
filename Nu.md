@@ -24,11 +24,11 @@ Contact one of the administrators from the list and ask him/her to follow the ne
 
 ## 2. Communication
 
-Every person affected must be aware of the incident. Find below the communication text to be sent to each group.
+Every person affected must be aware of the incident. Use [Slack](https://slack.com) to get in touch with each group of people and find the communication pattern below.
 
 * Stakeholders
 
-* Users: create a group with the affected people??????????? 
+* Users:
 
 _Hi Luna! I hope you're having a great day,_
 _I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe._
