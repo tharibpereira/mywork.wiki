@@ -30,34 +30,11 @@ Every person affected must be aware of the incident. Find below the communicatio
 
 * Users: create a group with the affected people??????????? 
 
-> Hi Luna! I hope you're having a great day,
-> I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe.
-> As we are still investigating the incident, we kindly ask you to keep it private until we have the all-clear from the Infosec team.
-> Please let me know if you have any questions.
-> Best wishes!
-
-
-<p align="center">
-   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/User_communication.PNG>
-</p>
-
-* Tech Manager/Eng Manager (via their Slack profile)
-
-_There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
-
-## 3. Generate new credentials
-Generate a new keypair via AWS console
-Send keypair to affected Nubanker via Slack direct message 
-Along with the key pair,
-
-https://github.com/nubank/nudev/blob/master/setupnu.sh or https://github.com/nubank/nu-setup
-https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html
-
-Hi Luna! I hope you're having a great day,
-I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe.
-As we are still investigating the incident, we kindly ask you to keep it private until we have the all-clear from the Infosec team.
-Please let me know if you have any questions.
-Best wishes!
+_Hi Luna! I hope you're having a great day,_
+_I'm reaching out about a possible security incident related to credentials identified by our Infosec team. Regarding this incident, we suspended your AWS permissions temporarily until we are 100% sure that every credential is safe._
+_As we are still investigating the incident, we kindly ask you to keep it private until we have the all-clear from the Infosec team._
+_Please let me know if you have any questions._
+_Best wishes!_
 
 
 <p align="left">
@@ -69,9 +46,14 @@ Best wishes!
 _There has been wrongful activity using this engineer's AWS account, please inform them that permissions associated with it have been temporarily blocked. Direct them to further understand the incident. Please advise them to keep the incident private until all-clear from Infosec"_
 
 ## 3. Generate new credentials
-Generate a new keypair via AWS console
-Send keypair to affected Nubanker via Slack direct message 
-Along with the key pair,
+
+**Generate a new keypair via AWS console**
+
+**Communication**
+Send keypair to affected Nubanker via Slack direct message
+
+Along with the key pair, instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`).
+One option is to use `nudev ./setupnu.sh`
 
 https://github.com/nubank/nudev/blob/master/setupnu.sh or https://github.com/nubank/nu-setup
 https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html
