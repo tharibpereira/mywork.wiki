@@ -103,14 +103,17 @@ Best Regards!
 ```
 Hi ***,
 
-The Nu Infosec team already mitigated any possible risk to our Nubankers. It was necessary to remove your credentials and generate new ones to make sure we are totally safe.
+The Nu Infosec team already mitigated any possible risk to our Nubankers. It was necessary to remove the credentials and generate new ones to make sure we are totally safe.
 
-Your new key is: ***
+Find below the new keys to share with them.
 
-Please, follow the steps below to update the key and have your access back.
+*** new key is: ***
+*** new key is: ***
 
-1. We suggest you update the keys at your `.bash_profile` or any other place where your keys are required. 
-2. Use the command [nudev ./setupnu.sh](https://github.com/nubank/nudev/blob/master/setupnu.sh), it's also likable to check [Nu setup](https://github.com/nubank/nu-setup)
+Please, advise them to follow the steps below to update the key and have their access back.
+
+1. We suggest you update the keys at your .bash_profile , or any other place where your keys are required.
+2. Use the command nudev ./setupnu.sh and, it's also likable to check Nu setup
 
 If you need any support raise your hand :mão: and someone from our security team will contact you to help you.
 
@@ -118,7 +121,7 @@ Best Regards!
 ```
 
 <p align="center">
-   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_users.PNG>
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_manager.PNG>
 </p>
 
 
