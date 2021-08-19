@@ -129,15 +129,53 @@ Best Regards!
 `Task 02`
 
 # Nu API 
+The Nu API is organized to...
 
-`public`
-This is the access modifier of the main method. It has to be public so that java runtime can execute this method. Remember that if you make any method non-public then it’s not allowed to be executed by any program, there are some access restrictions applied. So it means that the main method has to be public. Let’s see what happens if we define the main method as non-public.
 
-`static`
-When java runtime starts, there is no object of the class present. That’s why the main method has to be static so that JVM can load the class into memory and call the main method. If the main method won’t be static, JVM would not be able to call it because there is no object of the class is present. Let’s see what happens when we remove static from java main method.
 
-`void`
-Java programming mandates that every method provide the return type. Java main method doesn’t return anything, that’s why it’s return type is void. This has been done to keep things simple because once the main method is finished executing, java program terminates. So there is no point in returning anything, there is nothing that can be done for the returned object by JVM. If we try to return something from the main method, it will give compilation error as an unexpected return value. For example, if we have the main method like below.
+## The Nu API function
+
+`public static void findNeedles (String haystack, String[] needles) {`
+
+`public` is the access modifier of the main method. It has to be public so that the Java Runtime can execute this method. Remember that if you make any method non-public then it’s not allowed to be executed by any program, there are some access restrictions applied. So it means that the main method has to be public. Let’s see what happens if we define the main method as non-public. When java runtime starts, there is no object of the class present. That’s why the main method has to be `static` so that JVM can load the class into memory and call the main method. If the main method won’t be static, JVM would not be able to call it because there is no object of the class is present. Let’s see what happens when we remove static from the Java main method. Java programming mandates that every method provide the return type. Java's main method doesn’t return anything, that’s why its return type is `void`. This has been done to keep things simple because once the main method is finished executing, the Java program terminates. So there is no point in returning anything, there is nothing that can be done for the returned object by JVM. If we try to return something from the main method, it will give a compilation error as an unexpected return value. For example, if we have the main method like below. `findNeedles()` searches up to five words in an input argument string, count and log the number of occurrence(s) for each word. The method uses split function to split the given input argument string using following literals: \"\'\t\n\b\f\r
+
+\" double quotes character
+\' single quote character
+\t tab space character
+\n new line character
+\b back space character
+\f form feed character
+\r carriage return character
+
+Inputs:
+This method uses the following input parameters:
+
+`haystack`: string of any length
+`needles`: array of words used to search against the text in the haystack
+
+If `needles` (words) length is less than or equal to five, the method logs the search words along with the number of occurrences from a `haystack` (sentence) as shown below:
+* needles[0]: number of occurrences
+* needles[1]: number of occurrences
+
+If `needles` (words) length is greater than five, method logs following error message: 
+
+> “Too many words!”
+
+## Calling the API Method
+
+This method requires an input string: `haystack` and an array of search words: `needles`
+
+```
+String[] needles = {"hello", "there", "mac", "one", "123"};
+String haystack = "hello there hello! There is an apple macbook";
+findNeedles(haystack, needles);
+```
+
+## Limitations
+
+* This method can only accept five or fewer search arguments (words). If else, an error message will be logged in the console.
+* Input arguments with punctuation are recognized as different words. For example, “Hello” and “Hello!” are considered two different words.
+* Input arguments are case-sensitive. For example, “There” and “there” are considered two different words.
 
 ```
 public static void findNeedles(String haystack, String[] needles) {
@@ -160,28 +198,3 @@ if (needles.length > 5) {
  }
 ```
 
-função sem retorno 
-
-needles - agulha
- 
-recebe haystack - palheiro + retorno de agulhas 
-
-JAVA
-
-1. if = numero de agulhas (palavras mais que 5 letras) > 5 erro "too many words"
-
-2 If Not < 5 = cria um vetor do tamanho da string agulha 
-
-3. cria loop = declara uma variavel i. enquanto i<que o tamanho da agulha, ele incrementa 1 no i (nome da variável)
-
-4. declara um vetor chamado words e atribui como valor 
-
-pega o plaheiro e dividindo em partes específicas com os paramentros "[ \"\'\t\n\b\f\r]"
-
-5. abre outro loop (ver se a condição é real) declara a variavel j enquanto j< que a variavel words executa o loop e incrementa 1 no J
-
-6. if = se a posição j da variavel words e a posição i da variavel needles forem iguais ele adiciona um incremento da variavel count array 
-
-7. for = loop declara uma variavel J se j < que a variavel needles incrementa j 
-
-8. escreve uma mensagem na tela com a palavra da variavel needles e quantas vezes ela aparece no palheiro
