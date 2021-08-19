@@ -2,6 +2,8 @@
    <img width="15%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Image_1.png>
 </p>
 
+`Task 01`
+
 # Leakage of AWS credentials
 ### Learn how to act if a security incident related to the leakage of AWS credentials is identified
 
@@ -59,7 +61,6 @@ Please let me know if you have any questions.
 Best wishes!
 ```
 
-
 <p align="center">
    <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_Manager.PNG>
 </p>
@@ -67,10 +68,80 @@ Best wishes!
 ## 3. Generate new credentials
 The last part of our incident solving activity is to generate new [credentials](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/credentials.html) for the affected people.
 
-**Generate a new key pair**
+**Generating new key pairs**
 
 Use AWS console to [Create Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#having-ec2-create-your-key-pair)
 
-1. **Communicate the Nubankers:** Send the keypair to the affected Nubankers via [Slack](https://slack.com/) direct message. Use the message pattern below:
-2. instruct the Nubanker to update AWS keys wherever they are references (e.g., `.bash_profile`). One option is to use `nudev ./setupnu.sh`
-https://github.com/nubank/nudev/blob/master/setupnu.sh or https://github.com/nubank/nu-setup
+1. Send a message to the Nubankers affected via [Slack](https://slack.com/) direct message. The message must have the new key pair generated and the steps on how to update the AWS key. 
+
+Hi Luna, 
+
+The Nu Infosec team already mitigated any possible risk to our Nubankers. It was necessary to remove your credentials and generate new ones to make sure we are totally safe. 
+
+Your new key is: XXXXXXX
+
+Please, follow the steps below to update the key and have your access back,
+
+1. We suggest you update the keys at your `.bash_profile` or any other place where your keys are required. 
+2. Use the command [nudev ./setupnu.sh](https://github.com/nubank/nudev/blob/master/setupnu.sh), it's also likable to check [Nu setup](https://github.com/nubank/nu-setup)
+
+***
+`Task 02`
+
+# Nu API 
+
+`public`
+This is the access modifier of the main method. It has to be public so that java runtime can execute this method. Remember that if you make any method non-public then it’s not allowed to be executed by any program, there are some access restrictions applied. So it means that the main method has to be public. Let’s see what happens if we define the main method as non-public.
+
+`static`
+When java runtime starts, there is no object of the class present. That’s why the main method has to be static so that JVM can load the class into memory and call the main method. If the main method won’t be static, JVM would not be able to call it because there is no object of the class is present. Let’s see what happens when we remove static from java main method.
+
+`void`
+Java programming mandates that every method provide the return type. Java main method doesn’t return anything, that’s why it’s return type is void. This has been done to keep things simple because once the main method is finished executing, java program terminates. So there is no point in returning anything, there is nothing that can be done for the returned object by JVM. If we try to return something from the main method, it will give compilation error as an unexpected return value. For example, if we have the main method like below.
+
+```
+public static void findNeedles(String haystack, String[] needles) {
+if (needles.length > 5) {
+   System.err.println("Too many words!");
+  } else {
+   int[] countArray = new int[needles.length];
+   for (int i = 0; i < needles.length; i++) {
+    String[] words = haystack.split("[ \"\'\t\n\b\f\r]", 0);
+     for (int j = 0; j < words.length; j++) {
+      if (words[j].compareTo(needles[i]) == 0) {
+       countArray[i]++;
+      }
+     }
+    }
+    for (int j = 0; j < needles.length; j++) {
+     System.out.println(needles[j] + ": " + countArray[j]);
+    }
+   }
+ }
+```
+
+função sem retorno 
+
+needles - agulha
+ 
+recebe haystack - palheiro + retorno de agulhas 
+
+JAVA
+
+1. if = numero de agulhas (palavras mais que 5 letras) > 5 erro "too many words"
+
+2 If Not < 5 = cria um vetor do tamanho da string agulha 
+
+3. cria loop = declara uma variavel i. enquanto i<que o tamanho da agulha, ele incrementa 1 no i (nome da variável)
+
+4. declara um vetor chamado words e atribui como valor 
+
+pega o plaheiro e dividindo em partes específicas com os paramentros "[ \"\'\t\n\b\f\r]"
+
+5. abre outro loop (ver se a condição é real) declara a variavel j enquanto j< que a variavel words executa o loop e incrementa 1 no J
+
+6. if = se a posição j da variavel words e a posição i da variavel needles forem iguais ele adiciona um incremento da variavel count array 
+
+7. for = loop declara uma variavel J se j < que a variavel needles incrementa j 
+
+8. escreve uma mensagem na tela com a palavra da variavel needles e quantas vezes ela aparece no palheiro
