@@ -43,7 +43,7 @@ Best wishes!
 ```
 
 <p align="center">
-   <img width="60%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_User.PNG>
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_User.PNG>
 </p>
 
 **Tech/Eng Manager**
@@ -62,7 +62,7 @@ Best wishes!
 ```
 
 <p align="center">
-   <img width="60%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_Manager.PNG>
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/Communication_Manager.PNG>
 </p>
 
 ## 3. Generate new credentials
@@ -74,11 +74,15 @@ Use AWS console to [Create Key Pair](https://docs.aws.amazon.com/AWSEC2/latest/U
 
 1. Send a message to the Nubankers affected via [Slack](https://slack.com/) direct message. The message must have the new key pair generated and the steps on how to update the AWS key. 
 
-```
-Hi Luna,
-The Nu Infosec team already mitigated any possible risk to our Nubankers :rosto_festivo:. It was necessary to remove your credentials and generate new ones to make sure we are totally safe.`
 
-Your new key is: NULUAWS
+**Users**
+
+```
+Hi ***,
+
+The Nu Infosec team already mitigated any possible risk to our Nubankers. It was necessary to remove your credentials and generate new ones to make sure we are totally safe.
+
+Your new key is: ***
 
 Please, follow the steps below to update the key and have your access back.
 
@@ -91,11 +95,31 @@ Best Regards!
 ```
 
 <p align="center">
-   <img width="60%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_users.PNG>
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_users.PNG>
 </p>
 
+**Tech/Eng Manager**
 
+```
+Hi ***,
 
+The Nu Infosec team already mitigated any possible risk to our Nubankers. It was necessary to remove your credentials and generate new ones to make sure we are totally safe.
+
+Your new key is: ***
+
+Please, follow the steps below to update the key and have your access back.
+
+1. We suggest you update the keys at your `.bash_profile` or any other place where your keys are required. 
+2. Use the command [nudev ./setupnu.sh](https://github.com/nubank/nudev/blob/master/setupnu.sh), it's also likable to check [Nu setup](https://github.com/nubank/nu-setup)
+
+If you need any support raise your hand :mão: and someone from our security team will contact you to help you.
+
+Best Regards!
+```
+
+<p align="center">
+   <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_users.PNG>
+</p>
 
 
 ***
