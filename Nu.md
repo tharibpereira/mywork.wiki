@@ -133,7 +133,7 @@ The Nu API is a public method that prints the number of occurrences of up to fiv
 
 ## The Nu API function
 
-`public static void findNeedles (String haystack, String[] needles) {`
+`public static void findNeedles`
 
 `public` is the access modifier of the main method. It has to be public so that the Java Runtime can execute this method. Remember that if you make any method non-public then it’s not allowed to be executed by any program, there are some access restrictions applied. So it means that the main method has to be public. When java runtime starts, there is no object of the class present. That’s why the main method has to be `static` so that JVM can load the class into memory and call the main method. If the main method won’t be static, JVM would not be able to call it because there is no object of the class is present. Let’s see what happens when we remove static from the Java main method. Java programming mandates that every method provide the return type. Java's main method doesn’t return anything, that’s why its return type is `void`. This has been done to keep things simple because once the main method is finished executing, the Java program terminates. So there is no point in returning anything, there is nothing that can be done for the returned object by JVM. If we try to return something from the main method, it will give a compilation error as an unexpected return value. For example, if we have the main method like below. `findNeedles()` searches up to five words in an input argument string, count and log the number of occurrence(s) for each word. The method uses split function to split the given input argument string using following literals: \"\'\t\n\b\f\r
 
@@ -149,19 +149,23 @@ The Nu API is a public method that prints the number of occurrences of up to fiv
    <img width="50%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/code.PNG>
 </p>
 
-Inputs:
-This method uses the following input parameters:
+## Inputs:
 
-`haystack`: a string of any length
-`needles`: array of words used to search against the text in the haystack
+This method uses `haystack` and `needles` as input parameters:
+
+* `haystack` is a string of any length
+* `needles` is an array of words used to search against the text in the haystack
+
+### Console Outputs:
 
 If `needles` (words) length is less than or equal to five, the method logs the search words along with the number of occurrences from a `haystack` (sentence) as shown below:
+
 * needles[0]: number of occurrences
 * needles[1]: number of occurrences
 
 If `needles` (words) length is greater than five, the method logs the following error message: 
 
-> “Too many words!”
+* “Too many words!”
 
 ## Calling the API Method
 
@@ -172,6 +176,9 @@ String[] needles = {"hello", "there", "mac", "one", "123"};
 String haystack = "hello there hello! There is an apple macbook";
 findNeedles(haystack, needles);
 ```
+<p align="left">
+   <img width="50%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/result.PNG>
+</p>
 
 ## Limitations
 
@@ -179,7 +186,6 @@ findNeedles(haystack, needles);
 * Input arguments with punctuation are recognized as different words. For example, “Hello” and “Hello!” are considered two different words.
 * Input arguments are case-sensitive. For example, “There” and “there” are considered two different words.
 
-## Result
 
 
 
