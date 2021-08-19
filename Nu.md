@@ -9,10 +9,6 @@
 
 This guide demonstrates how to contain or prevent an attack on our systems. For demonstration purposes, we’ll build the sequence of actions that has to be followed if an incident related to the leakage of AWS credentials happens. You can see the complete flow in our incident diagram.
 
-<p align="center">
-   <img width="15%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/FLUXOGRAMA.PNG>
-</p>
-
 ## 1. Remove permissions
 When the leakage of credentials is identified, the first action that must be taken is to remove all permissions from the affected users. 
 
@@ -126,6 +122,12 @@ Best Regards!
 
 <p align="center">
    <img width="70%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/instructions_manager.PNG>
+</p>
+
+## Incident Diagram
+
+<p align="center">
+   <img width="60%" alt="Plug JS" title="Plug JS" src=https://github.com/tharibpereira/mywork/blob/main/FLUXOGRAMA.PNG>
 </p>
 
 
